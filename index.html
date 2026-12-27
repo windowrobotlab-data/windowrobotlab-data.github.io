@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Window Cleaning Robot Open Benchmark Dataset (2026)</title>
+  <meta name="description" content="A neutral, ad-free, affiliate-free open CSV benchmark dataset compiling hardware specifications and residential field observations across 9 robotic window cleaners.">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0369a1;
+      --accent-hover: #075985;
+      --tint: #f1f5f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .badge {
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: var(--tint);
+      padding: 0.4rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.25rem;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+    }
+    th, td {
+      padding: 0.65rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    thead th {
+      background: var(--tint);
+      font-weight: 600;
+      color: var(--text);
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: #f8fafc; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--tint);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.15rem;
+    }
+    .card h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1rem;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    ul.links {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+    ul.links li { margin-bottom: 0.5rem; }
+    a { color: var(--accent); }
+    a:hover { color: var(--accent-hover); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1rem 0 0.5rem;
+    }
+    @media (max-width: 640px) {
+      header, section { padding: 1.25rem; }
+      h1 { font-size: 1.45rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Window Cleaning Robot Open Benchmark Dataset (2026)</h1>
+      <p class="subtitle">
+        A neutral, open-access CSV dataset compiling verified hardware specifications and residential testing observations across 9 robotic window cleaners. Hosted on GitHub Pages with zero ads, zero trackers, and zero affiliate links.
+      </p>
+      <div class="actions">
+        <a class="btn" href="benchmarks-2026.csv" download>Download benchmarks-2026.csv</a>
+        <span class="badge">9 Models · 12 Verified Columns · Plain CSV</span>
+      </div>
+    </header>
+
+    <section aria-labelledby="dataset-heading">
+      <h2 id="dataset-heading">2026 Hardware &amp; Field Benchmark Table</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>FormFactor</th>
+              <th>BaseStation</th>
+              <th>DockWeightKg</th>
+              <th>AutoPadWash</th>
+              <th>RatedSuctionPa</th>
+              <th>MeasuredNoiseDB</th>
+              <th>UPSHoldMin</th>
+              <th>EdgeGapMM</th>
+              <th>MinPaneCM</th>
+              <th>MaxTiltNotes</th>
+              <th>PowerMode</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>ECOVACS WINBOT W3 Omni</td><td>Square</td><td>7-in-1 Vortex Wash</td><td>10.3</td><td>Yes (60s)</td><td>10000</td><td>65-68</td><td>30+</td><td>1-2</td><td>30x40</td><td>0-90 upright / 0-45 inverted</td><td>Battery 130m + AC</td></tr>
+            <tr><td>ECOVACS WINBOT W2S Omni</td><td>Square</td><td>6-in-1 Portable</td><td>5.2</td><td>No</td><td>8000</td><td>64-66</td><td>30+</td><td>1-2</td><td>30x40</td><td>Vertical framed/frameless</td><td>Battery 110m + AC</td></tr>
+            <tr><td>ECOVACS WINBOT W2 Pro Omni</td><td>Square</td><td>6-in-1 Portable</td><td>5.2</td><td>No</td><td>5500</td><td>64-66</td><td>30+</td><td>Fixed pad</td><td>30x40</td><td>Vertical framed/frameless</td><td>Battery 110m + AC</td></tr>
+            <tr><td>ECOVACS WINBOT W2S PRO</td><td>Square</td><td>None (Corded)</td><td>0</td><td>No</td><td>10000</td><td>64-66</td><td>30+</td><td>1-2</td><td>30x40</td><td>Vertical framed/frameless</td><td>AC Corded</td></tr>
+            <tr><td>ECOVACS WINBOT Mini 2</td><td>Compact Square</td><td>None (Corded)</td><td>0</td><td>No</td><td>N/A</td><td>Compact class</td><td>30+</td><td>Narrow frame fit</td><td>Compact/narrow</td><td>+/-45 deg tilted rated</td><td>AC Corded</td></tr>
+            <tr><td>HOBOT S7 Pro</td><td>Square</td><td>None (Corded)</td><td>0</td><td>No</td><td>4800</td><td>64-66</td><td>20</td><td>Corner-capable</td><td>Vertical glass</td><td>ELB frameless sensing</td><td>AC Corded</td></tr>
+            <tr><td>HOBOT-298</td><td>Round Dual-Pad</td><td>None (Corded)</td><td>0</td><td>No</td><td>Vacuum seal</td><td>Mid class</td><td>20</td><td>Wide corner gap</td><td>Rectangular</td><td>Vertical glass</td><td>AC Corded</td></tr>
+            <tr><td>HUTT H10</td><td>Square</td><td>None (Corded)</td><td>0</td><td>No</td><td>Adaptive</td><td>60-62</td><td>20+</td><td>~40mm corner</td><td>Standard panes</td><td>Vertical glass</td><td>AC Corded</td></tr>
+            <tr><td>MOVA T1 Station</td><td>Square</td><td>BoostBay Battery</td><td>8.2</td><td>No</td><td>10000</td><td>Mid class</td><td>30+</td><td>~1mm brushes</td><td>40cm+ width</td><td>No frosted film</td><td>Battery 50-60m heated + AC</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="notes-heading">
+      <h2 id="notes-heading">Safety &amp; Testing Notes</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Smooth Floor Anchor vs. Carpet</h3>
+          <p>Base-station docks with vacuum suction cups require smooth, sealed hard flooring for anchoring; on carpet or rugs, tether safety relies on counterweight mass and proper safety-rope tie-off.</p>
+        </div>
+        <div class="card">
+          <h3>20–30+ Min UPS Power-Cut Hold</h3>
+          <p>All listed units integrate an internal backup battery (UPS) rated to hold the robot onto vertical glass for 20 to 30+ minutes during an AC power interruption while sounding an alarm.</p>
+        </div>
+        <div class="card">
+          <h3>Sealed Non-Opening Pane Limit</h3>
+          <p>Exterior cleaning on sealed, non-opening high-rise panes without safe exterior access or compliant anchor points remains restricted by safety tether geometry and local building rules.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="refs-heading">
+      <h2 id="refs-heading">Editorial References &amp; Tools</h2>
+      <ul class="links">
+        <li><a href="https://windowrobotlab.com/window-cleaning-robot-statistics/">Full 2026 Benchmark Statistics (Window Robot Lab)</a></li>
+        <li><a href="https://windowrobotlab.com/calculator/">Interactive 5-Year ROI &amp; Home Fit Calculator</a></li>
+        <li><a href="https://windowrobotlab.com/">Window Robot Lab Home</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Maintained by Window Robot Lab Editorial Team &middot; <a href="mailto:support@windowrobotlab.com">support@windowrobotlab.com</a>
+    </footer>
+  </main>
+</body>
+</html>
