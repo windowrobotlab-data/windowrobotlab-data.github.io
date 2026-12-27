@@ -1,0 +1,10 @@
+Model,FormFactor,BaseStation,DockWeightKg,AutoPadWash,RatedSuctionPa,MeasuredNoiseDB,UPSHoldMin,EdgeGapMM,MinPaneCM,MaxTiltNotes,PowerMode
+ECOVACS WINBOT W3 Omni,Square,7-in-1 Vortex Wash,10.3,Yes (60s),10000,65-68,30+,1-2,30x40,0-90 upright / 0-45 inverted,Battery 130m + AC
+ECOVACS WINBOT W2S Omni,Square,6-in-1 Portable,5.2,No,8000,64-66,30+,1-2,30x40,Vertical framed/frameless,Battery 110m + AC
+ECOVACS WINBOT W2 Pro Omni,Square,6-in-1 Portable,5.2,No,5500,64-66,30+,Fixed pad,30x40,Vertical framed/frameless,Battery 110m + AC
+ECOVACS WINBOT W2S PRO,Square,None (Corded),0,No,10000,64-66,30+,1-2,30x40,Vertical framed/frameless,AC Corded
+ECOVACS WINBOT Mini 2,Compact Square,None (Corded),0,No,N/A,Compact class,30+,Narrow frame fit,Compact/narrow,+/-45 deg tilted rated,AC Corded
+HOBOT S7 Pro,Square,None (Corded),0,No,4800,64-66,20,Corner-capable,Vertical glass,ELB frameless sensing,AC Corded
+HOBOT-298,Round Dual-Pad,None (Corded),0,No,Vacuum seal,Mid class,20,Wide corner gap,Rectangular,Vertical glass,AC Corded
+HUTT H10,Square,None (Corded),0,No,Adaptive,60-62,20+,~40mm corner,Standard panes,Vertical glass,AC Corded
+MOVA T1 Station,Square,BoostBay Battery,8.2,No,10000,Mid class,30+,~1mm brushes,40cm+ width,No frosted film,Battery 50-60m heated + AC
